@@ -1,10 +1,10 @@
-Hap10
+Hap10: haplotype assembly for polyploid
 ======
 
 
 
-The goal is to reconstruct accurate and long haplotypes polyploid genome using linked reads.
-
+The goal is to reconstruct accurate and long haplotypes polyploid genome using linked reads ([10xgenomics](www.10xgenomics.com)).
+You can use it for haplotype phasing (phase the SNPs) also know as haplotype assembly of 10x read data (10x genomics).
 
 ## Workflow of Hap10
 
